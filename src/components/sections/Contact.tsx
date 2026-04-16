@@ -89,12 +89,22 @@ export default function Contact() {
               viewport={{ once: true }}
               className="glass-card p-8 md:p-12 rounded-[2rem] border border-white/10"
             >
-              <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
+              <form 
+                className="space-y-8" 
+                action="https://formsubmit.co/prajwalkhob@gmail.com" 
+                method="POST"
+              >
+                {/* FormSubmit Configuration */}
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_template" value="box" />
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="space-y-2 relative group">
                     <label className="text-xs text-gray-400 uppercase tracking-widest">Name</label>
                     <input 
                       type="text" 
+                      name="name"
+                      required
                       className="w-full bg-transparent border-b border-white/20 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors"
                       placeholder="John Doe"
                     />
@@ -103,6 +113,8 @@ export default function Contact() {
                     <label className="text-xs text-gray-400 uppercase tracking-widest">Email</label>
                     <input 
                       type="email" 
+                      name="email"
+                      required
                       className="w-full bg-transparent border-b border-white/20 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors"
                       placeholder="john@example.com"
                     />
@@ -113,6 +125,8 @@ export default function Contact() {
                   <label className="text-xs text-gray-400 uppercase tracking-widest">Subject</label>
                   <input 
                     type="text" 
+                    name="_subject"
+                    required
                     className="w-full bg-transparent border-b border-white/20 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors"
                     placeholder="Opportunity / Collaboration"
                   />
@@ -121,13 +135,18 @@ export default function Contact() {
                 <div className="space-y-2 relative group">
                   <label className="text-xs text-gray-400 uppercase tracking-widest">Message</label>
                   <textarea 
+                    name="message"
+                    required
                     rows={4}
                     className="w-full bg-transparent border-b border-white/20 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors resize-none"
                     placeholder="Tell me about your project..."
                   ></textarea>
                 </div>
 
-                <button className="w-full md:w-auto px-10 py-4 bg-white text-black font-bold uppercase tracking-widest text-sm rounded-full flex items-center justify-center gap-3 hover:bg-cyan-400 hover:shadow-[0_0_20px_rgba(0,223,216,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                <button 
+                  type="submit"
+                  className="w-full md:w-auto px-10 py-4 bg-white text-black font-bold uppercase tracking-widest text-sm rounded-full flex items-center justify-center gap-3 hover:bg-cyan-400 hover:shadow-[0_0_20px_rgba(0,223,216,0.4)] transition-all duration-300 transform hover:-translate-y-1"
+                >
                   Send Message <Send size={16} />
                 </button>
               </form>
