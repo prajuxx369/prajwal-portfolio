@@ -36,7 +36,7 @@ export default function Navbar() {
     >
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
         <Link href="/" className="text-xl font-bold font-outfit uppercase tracking-widest text-white z-50 relative group">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">P.</span> Khobragade
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">PORT</span>FOLIO
           <div className="absolute -bottom-1 left-0 w-0 h-[2px] bg-cyan-400 transition-all duration-300 group-hover:w-full"></div>
         </Link>
 
@@ -51,6 +51,14 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+          <a
+            href="https://linkedin.com/in/prajuxx369"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-gray-300 hover:text-blue-400 transition-colors uppercase tracking-wider"
+          >
+            LinkedIn
+          </a>
           <a
             href="/resume.pdf"
             target="_blank"
@@ -96,6 +104,17 @@ export default function Navbar() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={mobileMenuOpen ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                 transition={{ delay: navLinks.length * 0.1, duration: 0.5 }}
+              href="https://linkedin.com/in/prajuxx369"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 px-8 py-3 text-lg font-medium text-white border border-white/20 rounded-full hover:bg-white/10 transition-colors"
+            >
+              LinkedIn
+            </motion.a>
+            <motion.a
+                initial={{ opacity: 0, y: 20 }}
+                animate={mobileMenuOpen ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+                transition={{ delay: (navLinks.length + 1) * 0.1, duration: 0.5 }}
               href="/resume.pdf"
               target="_blank"
               className="mt-4 px-8 py-3 text-lg font-medium text-black bg-cyan-400 rounded-full hover:bg-cyan-300 transition-colors"

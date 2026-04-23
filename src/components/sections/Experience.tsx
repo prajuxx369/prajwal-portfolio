@@ -43,7 +43,7 @@ export default function Experience() {
   const lineHeight = useTransform(scrollYProgress, [0, 0.8], ["0%", "100%"]);
 
   return (
-    <section id="experience" ref={containerRef} className="py-32 relative bg-[#030305]">
+    <section id="experience" ref={containerRef} className="py-32 relative bg-transparent">
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 40 }}

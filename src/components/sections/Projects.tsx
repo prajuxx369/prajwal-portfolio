@@ -128,7 +128,7 @@ const ProjectCard = ({ project, index }: { project: any, index: number }) => {
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 sm:py-32 relative bg-[#010102]">
+    <section id="projects" className="py-24 sm:py-32 relative bg-transparent">
       <div className="container mx-auto px-4 sm:px-6 md:px-12 relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 sm:mb-20">
           <motion.div

@@ -1,14 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import HeroScene from "../canvas/HeroScene";
 
 export default function Hero() {
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden">
-      {/* 3D Background */}
-      <HeroScene />
-
+      {/* 3D Background - Now Global */}
       {/* Grid Pattern overlay */}
       <div className="absolute inset-0 bg-[url('/bg-grid.svg')] bg-center [mask-image:radial-gradient(ellipse_60%_60%_at_50%_50%,#000_20%,transparent_100%)] opacity-20 pointer-events-none z-0 mix-blend-overlay"></div>
 
@@ -21,7 +18,7 @@ export default function Hero() {
           >
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold font-outfit leading-[1.1] tracking-tight selection:bg-cyan-500/30">
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-gray-100 to-gray-400">
-                Prajwal Khobragade
+                Full-Stack Developer
               </span>
             </h1>
           </motion.div>
@@ -66,7 +63,9 @@ export default function Hero() {
               Download Resume
             </a>
             <a
-              href="#contact"
+              href="https://linkedin.com/in/prajuxx369"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-8 py-4 text-gray-300 hover:text-cyan-400 font-medium transition-colors uppercase tracking-widest text-sm underline-offset-8 decoration-1 hover:underline"
             >
               Let&apos;s Connect

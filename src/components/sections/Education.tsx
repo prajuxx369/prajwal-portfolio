@@ -139,7 +139,7 @@ const EducationCard = ({ item }: { item: typeof educationData[0] }) => {
 
 export default function Education() {
   return (
-    <section className="py-32 relative bg-[#030305] overflow-hidden" id="education" style={{ perspective: "1000px" }}>
+    <section className="py-32 relative bg-transparent overflow-hidden" id="education" style={{ perspective: "1000px" }}>
       {/* Background Ambience */}
       <div className="absolute top-0 right-0 w-full md:w-1/2 h-full bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-violet-900/10 via-transparent to-transparent pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-full md:w-1/2 h-full bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-blue-900/10 via-transparent to-transparent pointer-events-none" />

@@ -64,7 +64,7 @@ export default function Skills() {
   const x = useTransform(scrollYProgress, [0, 1], ["5%", "-65%"]);
 
   return (
-    <section ref={containerRef} id="skills" className="relative h-[300vh] bg-[#010102]">
+    <section ref={containerRef} id="skills" className="relative h-[300vh] bg-transparent">
       <div className="sticky top-0 h-screen flex flex-col justify-center overflow-hidden">
         
         {/* Background elements */}

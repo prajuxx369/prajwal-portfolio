@@ -12,7 +12,7 @@ const LinkedinIcon = ({ size }: { size: number }) => (
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-32 relative bg-[#010102]">
+    <section id="contact" className="py-32 relative bg-transparent">
       <div className="absolute top-0 w-full h-px bg-gradient-to-r from-transparent via-cyan-500/20 to-transparent" />
       <div className="absolute bottom-0 w-full h-[500px] bg-gradient-to-t from-cyan-900/10 to-transparent pointer-events-none" />
 
@@ -159,7 +159,7 @@ export default function Contact() {
       {/* Footer minimal */}
       <div className="absolute bottom-0 w-full py-6 border-t border-white/5 text-center px-6">
         <p className="text-gray-500 text-sm font-mono uppercase tracking-widest">
-          © {new Date().getFullYear()} Prajwal Khobragade. Built with Next.js & Framer Motion.
+          © {new Date().getFullYear()} Portfolio. Built with Next.js & Framer Motion.
         </p>
       </div>
     </section>
